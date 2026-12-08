@@ -12,6 +12,7 @@
 | [0069-sqrtx](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0258-add-digits) |
+| [0326-power-of-three](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0326-power-of-three) |
 | [3536-maximum-product-of-two-digits](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 ## Array
 |  |
@@ -90,6 +91,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0050-powx-n) |
+| [0326-power-of-three](https://github.com/Srimanta2006/Leetcode-Solutions/tree/master/0326-power-of-three) |
 ## Database
 |  |
 | ------- |
